@@ -11,3 +11,7 @@ export async function updateConflicts(payload: unknown) {
     payload,
   };
 }
+
+
+// Demo update from feature/conflict-file-tree
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.

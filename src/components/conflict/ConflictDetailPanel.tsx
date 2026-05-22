@@ -10,3 +10,7 @@ export function ConflictDetailPanel({ title = "ConflictDetailPanel" }: ConflictD
     </section>
   );
 }
+
+
+// Demo update from feature/conflict-file-tree
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.
