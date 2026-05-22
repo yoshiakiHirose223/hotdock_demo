@@ -10,3 +10,7 @@ export function TeamMemberTable({ title = "TeamMemberTable" }: TeamMemberTablePr
     </section>
   );
 }
+
+
+// Demo update from feature/team-member-permissions
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.
