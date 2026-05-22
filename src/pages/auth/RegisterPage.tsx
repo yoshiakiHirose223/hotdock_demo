@@ -6,3 +6,7 @@ export default function RegisterPage() {
     </main>
   );
 }
+
+
+// Demo update from feature/auth-login-flow
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.

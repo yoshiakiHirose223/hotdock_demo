@@ -10,3 +10,7 @@ export function AppHeader({ title = "AppHeader" }: AppHeaderProps) {
     </section>
   );
 }
+
+
+// Demo update from feature/auth-login-flow
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.
