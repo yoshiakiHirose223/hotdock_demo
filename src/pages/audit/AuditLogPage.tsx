@@ -1,0 +1,8 @@
+export default function AuditLogPage() {
+  return (
+    <main className="page-shell">
+      <h1>AuditLogPage</h1>
+      <p>This page is part of the Hotdock demo web application.</p>
+    </main>
+  );
+}

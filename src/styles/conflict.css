@@ -1,0 +1,11 @@
+.conflict-section {
+  display: grid;
+  gap: 16px;
+  padding: 24px;
+}
+
+.conflict-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #ffffff;
+}

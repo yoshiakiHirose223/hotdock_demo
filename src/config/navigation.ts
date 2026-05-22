@@ -1,0 +1,5 @@
+export const navigation = {
+  enabled: true,
+  label: "Navigation",
+  description: "Configuration for Navigation in the Hotdock demo web app.",
+};
