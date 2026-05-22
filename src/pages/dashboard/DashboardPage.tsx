@@ -6,3 +6,7 @@ export default function DashboardPage() {
     </main>
   );
 }
+
+
+// Demo update from feature/repository-monitoring-dashboard
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.
