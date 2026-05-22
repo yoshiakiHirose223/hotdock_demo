@@ -10,3 +10,7 @@ export function PricingSection({ title = "PricingSection" }: PricingSectionProps
     </section>
   );
 }
+
+
+// Demo update from feature/landing-pricing-section
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.
