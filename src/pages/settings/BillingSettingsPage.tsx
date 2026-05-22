@@ -6,3 +6,7 @@ export default function BillingSettingsPage() {
     </main>
   );
 }
+
+
+// Demo update from feature/billing-plan-management
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.
