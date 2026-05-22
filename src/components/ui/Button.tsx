@@ -10,3 +10,7 @@ export function Button({ title = "Button" }: ButtonProps) {
     </section>
   );
 }
+
+
+// Demo update from refactor/shared-ui-components
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.

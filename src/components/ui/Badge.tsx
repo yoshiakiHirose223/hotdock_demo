@@ -10,3 +10,7 @@ export function Badge({ title = "Badge" }: BadgeProps) {
     </section>
   );
 }
+
+
+// Demo update from refactor/shared-ui-components
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.
