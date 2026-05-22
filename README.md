@@ -9,3 +9,8 @@ It contains:
 - repository monitoring components
 - conflict detection components
 - settings, billing, onboarding, and audit log areas
+
+
+## Demo update from `docs/lp-capture-scenario`
+
+This change is used to create a meaningful branch/file relationship for Hotdock screenshots.

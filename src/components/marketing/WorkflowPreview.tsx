@@ -10,3 +10,7 @@ export function WorkflowPreview({ title = "WorkflowPreview" }: WorkflowPreviewPr
     </section>
   );
 }
+
+
+// Demo update from docs/lp-capture-scenario
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.
