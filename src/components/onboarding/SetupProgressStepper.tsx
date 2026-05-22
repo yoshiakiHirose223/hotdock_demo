@@ -10,3 +10,7 @@ export function SetupProgressStepper({ title = "SetupProgressStepper" }: SetupPr
     </section>
   );
 }
+
+
+// Demo update from feature/onboarding-repository-select
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.

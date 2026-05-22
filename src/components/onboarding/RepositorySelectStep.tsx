@@ -10,3 +10,7 @@ export function RepositorySelectStep({ title = "RepositorySelectStep" }: Reposit
     </section>
   );
 }
+
+
+// Demo update from feature/onboarding-repository-select
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.
