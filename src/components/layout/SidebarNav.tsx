@@ -10,3 +10,7 @@ export function SidebarNav({ title = "SidebarNav" }: SidebarNavProps) {
     </section>
   );
 }
+
+
+// Demo update from fix/mobile-sidebar-layout
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.
