@@ -10,3 +10,7 @@ export function SecurityEventBadge({ title = "SecurityEventBadge" }: SecurityEve
     </section>
   );
 }
+
+
+// Demo update from feature/audit-log-timeline
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.

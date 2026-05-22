@@ -10,3 +10,7 @@ export function AuditLogFilterBar({ title = "AuditLogFilterBar" }: AuditLogFilte
     </section>
   );
 }
+
+
+// Demo update from feature/audit-log-timeline
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.
