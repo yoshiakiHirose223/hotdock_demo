@@ -4,3 +4,7 @@ export type Notification = {
   status: string;
   updatedAt: string;
 };
+
+
+// Demo update from feature/notification-settings
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.

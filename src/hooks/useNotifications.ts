@@ -5,3 +5,7 @@ export function useNotifications() {
     error: null,
   };
 }
+
+
+// Demo update from feature/notification-settings
+// This change creates a meaningful branch/file relationship for Hotdock screenshots.
